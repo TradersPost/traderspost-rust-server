@@ -46,7 +46,11 @@ async fn finish(request: Request, next: Next) -> Response {
 }
 
 /// Where a sign-in may go back to: the client of this app, in a browser on this computer and on a phone. The last is the `scheme` in its app.json.
-const CLIENT_ADDRESSES: &str = "http://localhost/ http://127.0.0.1/ com.example.traderspostrustserver://signed-in";
+const CLIENT_ADDRESSES: [&str; 3] = [
+    "http://localhost/",
+    "http://127.0.0.1/",
+    "com.example.traderspostrustserver://signed-in",
+];
 
 pub fn from_environment() -> reqwest::Result<Arc<Gate>> {
     // With --demo it talks to the pretend TradersPost server that `npm run demo` of the client starts.
@@ -56,7 +60,7 @@ pub fn from_environment() -> reqwest::Result<Arc<Gate>> {
     } else {
         "https://api.traderspost.io"
     };
-    let addresses = setting("CLIENT_ADDRESSES", CLIENT_ADDRESSES);
+    let addresses = setting("CLIENT_ADDRESSES", &CLIENT_ADDRESSES.join(" "));
 
     Ok(Arc::new(Gate::new(
         &setting("TRADERSPOST_BASE_URL", api),
