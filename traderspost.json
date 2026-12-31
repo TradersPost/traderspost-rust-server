@@ -1,0 +1,13 @@
+{
+    "name": "traderspost-rust-server",
+    "description": "The server of a trading app on TradersPost, in Rust",
+    "server": {
+        "language": "rust",
+        "folder": ".",
+        "install": ["cargo", "fetch"],
+        "start": ["cargo", "run", "--quiet"],
+        "demo": ["cargo", "run", "--quiet", "--", "--demo"],
+        "test": ["cargo", "test"],
+        "nameIn": ["src/app.rs", "README.md"]
+    }
+}
