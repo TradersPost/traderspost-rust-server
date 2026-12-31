@@ -45,10 +45,11 @@ async fn finish(request: Request, next: Next) -> Response {
         .unwrap_or_else(|_| StatusCode::INTERNAL_SERVER_ERROR.into_response())
 }
 
-/// Where a sign-in may go back to: the client of this app, in a browser on this computer and on a phone. The last is the `scheme` in its app.json.
+/// Where a sign-in may go back to: the client of this app, in a browser on this computer and on a phone.
 const CLIENT_ADDRESSES: [&str; 3] = [
     "http://localhost/",
     "http://127.0.0.1/",
+    // The `scheme` in the app.json of the client.
     "com.example.traderspostrustserver://signed-in",
 ];
 
