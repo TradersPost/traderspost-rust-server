@@ -68,8 +68,8 @@ you want. What it knows is in memory, so after a restart it starts anew and does
 
 **It must not block.** It runs on [Tokio](https://tokio.rs), where a `std::thread::sleep` or a blocking library stops others too. Use libraries for Tokio.
 
-What all such servers share is the crate [`traderspost-relay`](https://github.com/TradersPost/traderspost-rust-relay). You get its fixes with
-`cargo update traderspost-relay`.
+What all such servers share is the crate [`traderspost-relay`](https://github.com/TradersPost/traderspost-rust-relay). It is not on crates.io yet, so
+`Cargo.toml` names its version on GitHub. For its fixes, put the newer version there.
 
 ## Where sign-ins are kept
 

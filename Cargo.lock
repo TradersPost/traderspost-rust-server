@@ -2035,7 +2035,7 @@ dependencies = [
 [[package]]
 name = "traderspost-relay"
 version = "0.1.0"
-source = "git+https://github.com/TradersPost/traderspost-rust-relay?branch=main#82da78d3e8282ac22994a5bd970c3f9a93693138"
+source = "git+https://github.com/TradersPost/traderspost-rust-relay?tag=v0.1.0#82da78d3e8282ac22994a5bd970c3f9a93693138"
 dependencies = [
  "aes-gcm",
  "axum",

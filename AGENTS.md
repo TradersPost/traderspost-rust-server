@@ -26,7 +26,7 @@ For AI coding agents and for people. It is the server of a trading app on [Trade
 `traderspost.json` has the commands for tools.
 
 The sign-in, the calls, the live data and the encryption are in the crate `traderspost-relay`. `cargo doc --no-deps -p traderspost-relay --open` shows what it offers.
-Never copy it into this app: `cargo update traderspost-relay` brings its fixes.
+Never copy it into this app: a newer version in `Cargo.toml` brings its fixes.
 
 ## Never break these
 
